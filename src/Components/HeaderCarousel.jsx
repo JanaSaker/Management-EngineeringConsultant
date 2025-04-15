@@ -24,6 +24,12 @@ function HeaderCarousel() {
         nav: true,
         items: 1,
         dots: true,
+        autoplay: true,
+        autoplayTimeout: 3700,
+        autoplayHoverPause: false, 
+        animateOut: 'fadeOut',
+        animateIn: 'fadeIn',
+
       };
     
       const slider = [
