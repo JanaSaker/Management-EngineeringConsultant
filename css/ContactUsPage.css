@@ -1,0 +1,168 @@
+.contact-centered-title{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center ;
+  margin: 2%;
+}
+.contact-title-1{
+color: var(--primary);
+font-family: "Teko",sans-serif;
+font-size: 3vh;
+letter-spacing: 5px;
+}
+.contact-title-2{
+  font-family: "Teko",sans-serif;
+  font-size: 4vh;
+  font-weight: 900;
+  width: 25%;
+  text-align: center;
+}
+.contact-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #ffffff;
+  gap: 3%;
+  padding-left: 20%;
+  padding-right:20% ;
+  align-items: stretch; 
+}
+.contact-box-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.7vh;
+  width: 50%;
+}
+.contact-sub-container {
+  flex: 1;
+  display: flex;
+  background-color: rgb(248,248,248);
+  padding:2%;
+}
+.contact-box {
+  flex: 1;
+  padding: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center
+}
+.contact-img {
+  width: 60px;
+  height: 60px;
+  background-color: #4A81B5; /* for now */
+  align-self: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-box-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2vh;
+  width: 50%;
+  height: 100%;
+  align-items: stretch;
+}
+.contact-paragraph,
+.contact-text {
+  font-size: 1.4vh;
+}
+.contact-info {
+  font-weight: 900;
+  font-size: 1.5vh;
+}
+.contact-input,
+.contact-input-name,
+.contact-input-mail,
+.contact-send-button {
+  font-size: 1.3vh;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.contact-paragraph,
+.contact-personal,
+.contact-first,
+.contact-second,
+.contact-third {
+  display: flex;
+  width: 100%;
+}
+.contact-personal > div {
+  flex: 1;
+  margin-right: 3%;
+}
+.contact-personal > div:last-child {
+  margin-right: 0;
+}
+#contact-message {
+  padding: 10px;
+  width: 100%;
+  font-size: 1.3vh;
+  box-sizing: border-box;
+  height: 150px; /* Adjustable height for better user experience */
+  resize: vertical; /* Allow resizing the textarea vertically */
+}
+
+#contact-message::placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0;
+  margin: 0;
+  transform: translate(10px, 10px);
+  color: gray;
+  pointer-events: none;
+}
+
+.contact-send-button{
+  background-color: var(--primary);
+  border: var(--primary);
+  color: #ffffff;
+  align-items: stretch;
+}
+.contact-send-button:hover{
+background-color: rgb(112, 154, 193);
+}
+.contact-info{
+  font-family: "Teko",sans-serif;
+  font-size: 2.2vh;
+}
+.contact-header-img {
+  background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(../img/carousel-1.jpg) center center no-repeat;
+  background-size: cover;
+}
+.contact-input:focus,
+.contact-input-name:focus,
+.contact-input-mail:focus,
+#contact-message:focus {
+  border: 2px solid var(--primary);
+  box-shadow: 0 0 5px var(--primary);
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column-reverse; /* Puts right box above the left */
+
+  }
+
+  .contact-box-left,
+  .contact-box-right {
+    width: 100%;
+  }
+ .contact-box-left{
+  margin-top: 4%;
+  height: 10%;
+ }
+
+  .contact-title-1,
+  .contact-title-2{
+   font-size: 2.4vh;
+    }
+
+}
