@@ -26,28 +26,37 @@ function HeaderCarousel() {
         dots: true,
       };
     
-      const slider= [
+      const slider = [
         {
-            id:1,
-            image:"img/carousel-1.jpg",
-            title:"Engineering & Project Management Experts",
-            subtitle:"Empowering construction success through expert design, planning, and dedicated client collaboration."
+          id: 1,
+          image: "img/carousel-1.jpg",
+          title: "Engineering & Project Management Experts",
+          subtitle:
+            "Empowering construction success through expert design, planning, and dedicated client collaboration.",
         },
         {
-            id:2,
-            image:"img/carousel-1.jpg",
-            title:"Best Architecture And Interior Design Services",
-            subtitle:" Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no. Kasd rebum ipsum et diam justo clita et kasd rebum sea elitr."
-
+          id: 2,
+          image: "img/carousel-2.jpg",
+          title: "Best Architecture And Interior Design Services",
+          subtitle:
+            "Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no. Kasd rebum ipsum et diam justo clita et kasd rebum sea elitr.",
         },
         {
-            id:3,
-            image:"img/carousel-1.jpg",
-            title:"Best Architecture And Interior Design Services",
-            subtitle:" Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no. Kasd rebum ipsum et diam justo clita et kasd rebum sea elitr."
-
-        }
-      ]
+          id: 3,
+          image: "img/carousel-1.jpg",
+          title: "Innovative Building Solutions",
+          subtitle:
+            "Revolutionizing construction through innovation, efficiency, and sustainable design practices.",
+        },
+        {
+          id: 4,
+          image: "img/carousel-1.jpg",
+          title: "Client-Focused Project Planning",
+          subtitle:
+            "We prioritize your vision with tailored strategies and collaborative project planning.",
+        },
+      ];
+      
     
       return (
         <>

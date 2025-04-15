@@ -20,22 +20,19 @@ const Footer = () => {
 
           {/* Services Section */}
           <div className="col-lg-3 col-md-6">
-            <h3 className="text-light mb-4">Services</h3>
-            <a className="btn btn-link" href="">Architecture</a>
-            <a className="btn btn-link" href="">3D Animation</a>
-            <a className="btn btn-link" href="">House Planning</a>
-            <a className="btn btn-link" href="">Interior Design</a>
-            <a className="btn btn-link" href="">Construction</a>
+            <h3 className="text-light mb-4">Pages</h3>
+            <a className="btn btn-link" href="buildings">Buildings</a>
+            <a className="btn btn-link" href="hotels">Hotels</a>
+            <a className="btn btn-link" href="special-projects">Special Projects</a>
+            <a className="btn btn-link" href="infrastructure">Infrastructure</a>
           </div>
 
           {/* Quick Links Section */}
           <div className="col-lg-3 col-md-6">
             <h3 className="text-light mb-4">Quick Links</h3>
-            <a className="btn btn-link" href="">About Us</a>
-            <a className="btn btn-link" href="">Contact Us</a>
-            <a className="btn btn-link" href="">Our Services</a>
-            <a className="btn btn-link" href="">Terms & Condition</a>
-            <a className="btn btn-link" href="">Support</a>
+            <a className="btn btn-link" href="">Home</a>
+            <a className="btn btn-link" href="/about-us">About Us</a>
+            <a className="btn btn-link" href="/contact">Contact Us</a>
           </div>
 
         </div>

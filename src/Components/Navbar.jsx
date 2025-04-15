@@ -68,17 +68,17 @@ const Navbar = () => {
                 Projects
               </a>
               <div className="dropdown-menu border-0 m-0">
-                <Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special-projects")}`}>
-                 Special Projects
-                </Link>
                 <Link to="/projects/buildings" className={`dropdown-item ${isActive("/buildings")}`}>
-                  Buildings
-                </Link>
+                  Buildings                
+                  </Link>
                 <Link to="/projects/hotels" className={`dropdown-item ${isActive("/hotels")}`}>
-                  Hotels
+                Hotels
+                </Link>
+                <Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special Projects")}`}>
+                  Special Projects
                 </Link>
                 <Link to="/projects/infrastructure" className={`dropdown-item ${isActive("/infrastructure")}`}>
-                  Infra Structure
+                  Infrastructure
                 </Link>
                
               </div>

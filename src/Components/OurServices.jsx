@@ -62,9 +62,7 @@ const OurServices = () => {
                   <img className="mb-4" src={service.icon} alt="Icon" />
                   <h3 className="mb-3">{service.title}</h3>
                   <p className="mb-4">{service.description}</p>
-                  {/* <a className="btn" href={service.link}>
-                    <i className="fa fa-plus text-primary me-3"></i>Read More
-                  </a> */}
+    
                 </div>
               </div>
             </div>
