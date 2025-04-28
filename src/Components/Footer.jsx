@@ -1,3 +1,4 @@
+import "../../css/footer.css";
 
 const Footer = () => {
   return (
@@ -6,35 +7,55 @@ const Footer = () => {
         <div className="row g-5">
           {/* Address Section */}
           <div className="col-lg-3 col-md-6">
-            <h3 className="text-light mb-4">Address</h3>
-            <p className="mb-2"><i className="fa fa-map-marker-alt text-light me-3"></i>123 Street, New York, USA</p>
-            <p className="mb-2"><i className="fa fa-phone-alt text-light me-3"></i>+012 345 67890</p>
-            <p className="mb-2"><i className="fa fa-envelope text-light me-3"></i>info@example.com</p>
+            <h3 className="text-light mb-4">Contact Information</h3>
+            <div className="d-flex mb-3 align-items-center">
+              <i className="fa fa-map-marker-alt text-light me-3"></i>
+              <a
+                className="btn-link text-white"
+                href="https://www.google.com/maps?q=Sami+Solh+Avenue+%E2%80%93+Joseph+Chahine+Building+%E2%80%93+7th+Floor+%E2%80%93+Beirut+%E2%80%93+Lebanon"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Sami Solh Avenue – Joseph Chahine Building – 7th Floor – Beirut, Lebanon
+              </a>
+            </div>
+            <div className="d-flex mb-3 align-items-center">
+              <i className="fa fa-phone-alt text-light me-3"></i>
+              <div>
+                <a className="btn-link text-white d-block" href="tel:9611383870">+961 1 383870</a>
+                <a className="btn-link text-white d-block" href="tel:9611383871">+961 1 383871</a>
+              </div>
+            </div>
+            <div className="d-flex mb-3 align-items-center">
+              <i className="fa fa-envelope text-light me-3"></i>
+              <a className="btn-link text-white" href="mailto:info@mecconsultant.com">info@mecconsultant.com</a>
+            </div>
             <div className="d-flex pt-2">
-              <a className="btn btn-square btn-outline-body me-1" href=""><i className="fab fa-twitter"></i></a>
-              <a className="btn btn-square btn-outline-body me-1" href=""><i className="fab fa-facebook-f"></i></a>
-              <a className="btn btn-square btn-outline-body me-1" href=""><i className="fab fa-youtube"></i></a>
-              <a className="btn btn-square btn-outline-body me-0" href=""><i className="fab fa-linkedin-in"></i></a>
+              <a className="btn btn-square btn-outline-light me-2" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <i className="fab fa-facebook-f"></i>
+              </a>
+              <a className="btn btn-square btn-outline-light" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <i className="fab fa-instagram"></i>
+              </a>
             </div>
           </div>
 
-          {/* Services Section */}
+          {/* Projects Section */}
           <div className="col-lg-3 col-md-6">
-            <h3 className="text-light mb-4">Pages</h3>
-            <a className="btn btn-link" href="buildings">Buildings</a>
-            <a className="btn btn-link" href="hotels">Hotels</a>
-            <a className="btn btn-link" href="special-projects">Special Projects</a>
-            <a className="btn btn-link" href="infrastructure">Infrastructure</a>
+            <h3 className="text-light mb-4">Projects</h3>
+            <a className="btn btn-link text-white" href="buildings">Buildings</a>
+            <a className="btn btn-link text-white" href="hotels">Hotels</a>
+            <a className="btn btn-link text-white" href="special-projects">Special Projects</a>
+            <a className="btn btn-link text-white" href="infrastructure">Infrastructure</a>
           </div>
 
           {/* Quick Links Section */}
           <div className="col-lg-3 col-md-6">
             <h3 className="text-light mb-4">Quick Links</h3>
-            <a className="btn btn-link" href="">Home</a>
-            <a className="btn btn-link" href="/about-us">About Us</a>
-            <a className="btn btn-link" href="/contact">Contact Us</a>
+            <a className="btn btn-link text-white" href="/">Home</a>
+            <a className="btn btn-link text-white" href="/about-us">About Us</a>
+            <a className="btn btn-link text-white" href="/contact">Contact Us</a>
           </div>
-
         </div>
       </div>
 

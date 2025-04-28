@@ -1,0 +1,25 @@
+.navbar-contact {
+    font-size: 0.95rem;
+  }
+  
+  .navbar-contact-link {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+  }
+  
+  .navbar-contact-link:hover {
+    color: #c8cacd; 
+    text-decoration: underline;
+  }
+  
+  .navbar-contact-icon {
+    color: #ffffff;
+    font-size: 1.2rem;
+  }
+  
+  .navbar-contact-separator {
+    margin: 0 0.5rem;
+    opacity: 0.7;
+  }
+  

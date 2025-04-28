@@ -1,0 +1,10 @@
+/* Base styling for .btn-link to set up transitions */
+.btn-link {
+    transition: transform 0.3s ease, color 0.3s ease, text-decoration 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Hover effect */
+  .btn-link:hover {
+    transform: scale(1.05);  /* Slightly increase size for hover */
+    color: grey;
+  }

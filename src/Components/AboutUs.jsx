@@ -6,24 +6,29 @@ function AboutUs() {
   return (
     <>
       {/* About Us Section */}
-      <div className="container-xxl py-5  animated fadeInUp">
+      <div className="container-xxl py-5 animated fadeInUp">
         <div className="container">
           <div className="row g-5">
             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
               <div className="about-img">
-                <img className="img-fluid" src="img/about-1.jpg" alt="About Image 1" />
-                <img className="img-fluid" src="img/about-2.jpg" alt="About Image 2" />
+                <img className="img-fluid" src="../../img/AboutUs/PHOTO 8.jpg" alt="About Image 1"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }}  />
+                <img className="img-fluid" src="../../img/AboutUs/PHOTO 9.jpg" alt="About Image 2"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
               </div>
             </div>
             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
               <h4 className="section-title">About Us</h4>
               <h1 className="display-5 mb-4">A Creative Architecture Agency For Your Dream Home</h1>
               <p>
-                Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet.
+                At MEC, we blend creativity with technical excellence to turn your ideas into beautifully built realities.
+                From modern homes to visionary commercial spaces, we’re your partner in design, planning, and execution.
               </p>
-              <p className="mb-4">
-                Stet no et lorem dolor et diam, amet duo ut dolore vero eos. No stet est diam rebum amet diam ipsum. Clita clita labore, dolor duo nonumy clita sit at, sed sit sanctus dolor eos.
-              </p>
+              <ul className="mb-4">
+                <li><strong>Client-First:</strong> Your vision leads the way—we make it happen.</li>
+                <li><strong>Streamlined Process:</strong> Combined consultancy and contracting for smooth execution.</li>
+                <li><strong>Smart Design:</strong> Creative concepts with real-world functionality.</li>
+                <li><strong>Delivered Right:</strong> On time, within budget, and always with pride.</li>
+              </ul>
+
               <div className="d-flex align-items-center mb-5">
                 <div className="d-flex flex-shrink-0 align-items-center justify-content-center border border-5 border-primary" style={{ width: "120px", height: "120px" }}>
                   <CounterUp start={0} end={25} duration={2000} />
@@ -34,7 +39,6 @@ function AboutUs() {
                   <h3 className="mb-0">Experience</h3>
                 </div>
               </div>
-           
             </div>
           </div>
         </div>

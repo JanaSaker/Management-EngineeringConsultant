@@ -3,42 +3,42 @@ import React from 'react';
 const services = [
   {
     title: 'Architecture',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Innovative and sustainable design solutions tailored to meet modern needs while preserving aesthetic integrity.',
     image: 'img/service-1.jpg',
     icon: 'img/icons/icon-5.png',
     link: '#'
   },
   {
     title: '3D Animation',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Realistic visualizations that bring designs to life through detailed architectural walkthroughs and animated concepts.',
     image: 'img/service-2.jpg',
     icon: 'img/icons/icon-6.png',
     link: '#'
   },
   {
     title: 'House Planning',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Functional and efficient layout planning customized for comfort, lifestyle, and future growth.',
     image: 'img/service-3.jpg',
     icon: 'img/icons/icon-7.png',
     link: '#'
   },
   {
     title: 'Interior Design',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Creative, client-focused interiors that combine style, comfort, and purposeful space usage.',
     image: 'img/service-4.jpg',
     icon: 'img/icons/icon-8.png',
     link: '#'
   },
   {
     title: 'Renovation',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Transforming existing spaces with strategic upgrades that enhance function, beauty, and value.',
     image: 'img/service-5.jpg',
     icon: 'img/icons/icon-9.png',
     link: '#'
   },
   {
     title: 'Construction',
-    description: 'Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet diam sed stet.',
+    description: 'Reliable, high-quality construction services executed with precision, professionalism, and safety.',
     image: 'img/service-6.jpg',
     icon: 'img/icons/icon-10.png',
     link: '#'

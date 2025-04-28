@@ -49,6 +49,17 @@ letter-spacing: 5px;
   flex-direction: column;
   justify-content: center
 }
+.contact-links {
+  color: #616161;
+}
+
+.contact-links:hover {
+  color: rgb(131, 127, 127) !important;
+  transform: scale(1.05);  /* Slightly increase size for hover */
+
+
+}
+
 .contact-img {
   width: 60px;
   height: 60px;
@@ -74,7 +85,9 @@ letter-spacing: 5px;
 .contact-info {
   font-weight: 900;
   font-size: 1.5vh;
+  color:#616161;
 }
+
 .contact-input,
 .contact-input-name,
 .contact-input-mail,
@@ -125,6 +138,7 @@ letter-spacing: 5px;
   color: #ffffff;
   align-items: stretch;
 }
+
 .contact-send-button:hover{
 background-color: rgb(112, 154, 193);
 }
@@ -144,6 +158,47 @@ background-color: rgb(112, 154, 193);
   box-shadow: 0 0 5px var(--primary);
   outline: none;
 }
+.contact-input-boxes{
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+/* Global Toast styles */
+.Toastify__toast {
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.Toastify__toast--success {
+  background-color: #28a745;
+}
+
+.Toastify__toast--error {
+  background-color: #dc3545;
+}
+
+
+.contact-send-button:disabled {
+  background-color: #b0c4de;
+  cursor: not-allowed;
+}
+
+.loading-spinner {
+  position: absolute;
+  right: 15px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
 
 @media (max-width: 768px) {
   .contact-container {
