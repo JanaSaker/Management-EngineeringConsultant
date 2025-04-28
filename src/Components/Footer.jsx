@@ -43,10 +43,10 @@ const Footer = () => {
           {/* Projects Section */}
           <div className="col-lg-3 col-md-6">
             <h3 className="text-light mb-4">Projects</h3>
-            <a className="btn btn-link text-white" href="buildings">Buildings</a>
-            <a className="btn btn-link text-white" href="hotels">Hotels</a>
-            <a className="btn btn-link text-white" href="special-projects">Special Projects</a>
-            <a className="btn btn-link text-white" href="infrastructure">Infrastructure</a>
+            <a className="btn btn-link text-white" href="/projects/buildings">Buildings</a>
+            <a className="btn btn-link text-white" href="/projects/hotels">Hotels</a>
+            <a className="btn btn-link text-white" href="/projects/special-projects">Special Projects</a>
+            <a className="btn btn-link text-white" href="/projects/infrastructure">Infrastructure</a>
           </div>
 
           {/* Quick Links Section */}
