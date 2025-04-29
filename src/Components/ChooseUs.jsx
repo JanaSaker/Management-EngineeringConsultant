@@ -1,20 +1,26 @@
 import React from 'react';
+import about3 from  '../assets/AboutUs/PHOTO 3.jpg'
+import about4 from '../assets/AboutUs/PHOTO 1.jpg'
+import icoabout1 from '../assets/icon/icon-2.png'
+import icoabout2 from '../assets/icon/icon-3.png'
+import icoabout3 from '../assets/icon/icon-4.png'
+
 
 const features = [
   {
     title: 'Design Approach',
     description: 'We prioritize functional creativity, merging architectural flair with engineering precision for efficient, beautiful spaces.',
-    icon: 'img/icons/icon-2.png',
+    icon:icoabout1,
   },
   {
     title: 'Innovative Solutions',
     description: 'MEC delivers forward-thinking strategies that meet complex project needs with smart, scalable designs.',
-    icon: 'img/icons/icon-3.png',
+    icon: icoabout2,
   },
   {
     title: 'Project Management',
     description: 'From planning to completion, our team ensures every project stays on track, on budget, and aligned with client goals.',
-    icon: 'img/icons/icon-4.png',
+    icon:icoabout3,
   },
 ];
 
@@ -47,8 +53,8 @@ const ChooseUs = () => {
           </div>
           <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
             <div className="feature-img">
-              <img className="img-fluid" src="../../img/AboutUs/PHOTO 3.jpg" alt="About Image 1"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
-              <img className="img-fluid" src="../../img/AboutUs/PHOTO 1.jpg" alt="About Image 2"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
+              <img className="img-fluid" src={about3} alt="About Image 1"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
+              <img className="img-fluid" src={about4} alt="About Image 2"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
             </div>
           </div>
         </div>

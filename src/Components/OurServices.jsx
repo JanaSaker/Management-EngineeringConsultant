@@ -1,46 +1,61 @@
 import React from 'react';
+import icoservice1 from '../../src/assets/icon/icon-5.png'
+import icoservice2 from '../../src/assets/icon/icon-6.png'
+import icoservice3 from '../../src/assets/icon/icon-7.png'
+import icoservice4 from '../../src/assets/icon/icon-8.png'
+import icoservice5 from '../../src/assets/icon/icon-9.png'
+import icoservice6 from '../../src/assets/icon/icon-10.png'
+
+import services1 from '../../src/assets/service/service-1.jpg'
+import services2 from '../../src/assets/service/service-2.jpg'
+import services3 from '../../src/assets/service/service-3.jpg'
+import services4 from '../../src/assets/service/service-4.jpg'
+import services5 from '../../src/assets/service/service-5.jpg'
+import services6 from '../../src/assets/service/service-6.jpg'
+
+
 
 const services = [
   {
     title: 'Architecture',
     description: 'Innovative and sustainable design solutions tailored to meet modern needs while preserving aesthetic integrity.',
-    image: 'img/service-1.jpg',
-    icon: 'img/icons/icon-5.png',
+    image: {services1},
+    icon: icoservice1,
     link: '#'
   },
   {
     title: '3D Animation',
     description: 'Realistic visualizations that bring designs to life through detailed architectural walkthroughs and animated concepts.',
-    image: 'img/service-2.jpg',
-    icon: 'img/icons/icon-6.png',
+    image: {services2},
+    icon: icoservice2,
     link: '#'
   },
   {
     title: 'House Planning',
     description: 'Functional and efficient layout planning customized for comfort, lifestyle, and future growth.',
-    image: 'img/service-3.jpg',
-    icon: 'img/icons/icon-7.png',
+    image: {services3},
+    icon: icoservice3,
     link: '#'
   },
   {
     title: 'Interior Design',
     description: 'Creative, client-focused interiors that combine style, comfort, and purposeful space usage.',
-    image: 'img/service-4.jpg',
-    icon: 'img/icons/icon-8.png',
+    image: {services4},
+    icon:icoservice4,
     link: '#'
   },
   {
     title: 'Renovation',
     description: 'Transforming existing spaces with strategic upgrades that enhance function, beauty, and value.',
-    image: 'img/service-5.jpg',
-    icon: 'img/icons/icon-9.png',
+    image:{services5},
+    icon: icoservice5,
     link: '#'
   },
   {
     title: 'Construction',
     description: 'Reliable, high-quality construction services executed with precision, professionalism, and safety.',
-    image: 'img/service-6.jpg',
-    icon: 'img/icons/icon-10.png',
+    image: [services6],
+    icon: icoservice6,
     link: '#'
   },
 ];

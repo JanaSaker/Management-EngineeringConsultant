@@ -93,7 +93,7 @@ export default function ContactUs() {
               <div className="contact-info">
                     <a
                     className="contact-links"
-                    href="https://www.google.com/maps?q=Sami+Solh+Avenue+%E2%80%93+Joseph+Chahine+Building+%E2%80%93+7th+Floor+%E2%80%93+Beirut+%E2%80%93+Lebanon"
+                    href="https://www.google.com/maps?q=Chahine+Building+%E2%80%93+7th+Floor+%E2%80%93+Beirut+%E2%80%93+Lebanon"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

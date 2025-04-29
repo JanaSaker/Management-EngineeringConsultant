@@ -1,5 +1,9 @@
 import React from 'react'
 
+import icon1 from '../assets/icon/icon-2.png'
+import icon2 from '../assets/icon/icon-3.png'
+import icon3 from '../assets/icon/icon-4.png'
+
 function Feature() {
   return (
     <div className="container-xxl py-5">
@@ -8,7 +12,7 @@ function Feature() {
         <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
           <div className="fact-item text-center bg-light h-100 p-5 pt-0 ">
             <div className="fact-icon">
-              <img src="img/icons/icon-2.png" alt="Icon" />
+              <img src={icon1} alt="Icon" />
             </div>
             <h3 className="mb-3">Design Approach</h3>
             <p className="mb-0">
@@ -18,7 +22,7 @@ function Feature() {
         <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
           <div className="fact-item text-center bg-light h-100 p-5 pt-0">
             <div className="fact-icon">
-              <img src="img/icons/icon-3.png" alt="Icon" />
+              <img src={icon2}alt="Icon" />
             </div>
             <h3 className="mb-3">Innovative Solutions</h3>
             <p className="mb-0">
@@ -28,7 +32,7 @@ function Feature() {
         <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
           <div className="fact-item text-center bg-light h-100 p-5 pt-0">
             <div className="fact-icon">
-              <img src="img/icons/icon-4.png" alt="Icon" />
+              <img src={icon3} alt="Icon" />
             </div>
             <h3 className="mb-3">Project Management</h3>
             <p className="mb-0">

@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import logo from "../../img/mec-logo-blue.png";
+import logo from "../../src/assets/mec-logo-blue.png";
 import '../../css/Navbar.css'
 const Navbar = () => {
   const location = useLocation(); 

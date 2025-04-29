@@ -1,42 +1,44 @@
 //buildings
-import hosn1 from "../img/AlHosn/PHOTO 4.jpg"
-import hosn2 from "../img/AlHosn/PHOTO 2.jpg"
-import bahri1 from "../img/BahriGarden/PHOTO 8.jpg"
-import bahri2 from "../img/BahriGarden/PHOTO 9.jpg"
-import belle1 from "../img/BelleVue/PHOTO 4.jpg"
-import belle2 from "../img/BelleVue/PHOTO 7.jpg"
-import van1 from "../img/VanDyke/PHOTO 4.jpg"
-import van2 from "../img/VanDyke/photo 7.jpg"
+import hosn1 from "../src/assets/AlHosn/PHOTO 2.jpg"
+import hosn2 from "../src/assets/AlHosn/PHOTO 4.jpg"
+import bahri1 from "../src/assets/BahriGarden/PHOTO 8.jpg"
+import bahri2 from "../src/assets/BahriGarden/PHOTO 9.jpg"
+import belle1 from "../src/assets/BelleVue/PHOTO 4.jpg"
+import belle2 from "../src/assets/BelleVue/PHOTO 7.jpg"
+import van1 from "../src/assets/VanDyke/PHOTO 4.jpg"
+import van2 from "../src/assets/VanDyke/photo 7.jpg"
 
 //hotels
-import ledix1 from "../img/LE DIX PHOTOS/PHOTO 1.jpg"
-import ledix2 from "../img/LE DIX PHOTOS/PHOTO 3.jpg"
-import leroyal1 from "../img/LeRoyalErbil/PHOTO 3.jpg"
-import leroyal2 from "../img/LeRoyalErbil/PHOTO 1.jpg"
-import leroyaldb1 from "../img/ROYAL DBAYE PHOTO/PHOTO 6.jpg"
-import leroyaldb2 from "../img/ROYAL DBAYE PHOTO/PHOTO 4.jpg"
-import hilton1 from "../img/HILTON PHOTO/ROOF INDOOR.jpg"
-import hilton2 from "../img/HILTON PHOTO/ROOF OUTDOOR.jpg"
-
-
-
+import ledix1 from "../src/assets/LE DIX PHOTOS/PHOTO 1.jpg"
+import ledix2 from "../src/assets/LE DIX PHOTOS/PHOTO 3.jpg"
+import leroyal1 from "../src/assets/LeRoyalErbil/PHOTO 3.jpg"
+import leroyal2 from "../src/assets/LeRoyalErbil/PHOTO 1.jpg"
+import leroyaldb1 from "../src/assets/ROYAL DBAYE PHOTO/PHOTO 6.jpg"
+import leroyaldb2 from "../src/assets/ROYAL DBAYE PHOTO/PHOTO 4.jpg"
+import hilton1 from "../src/assets/HILTON PHOTO/ROOF INDOOR.jpg"
+import hilton2 from "../src/assets/HILTON PHOTO/ROOF OUTDOOR.jpg"
 
 //specialproducts
-import saleh1 from "../img/SalehBarakat/PHOTO 3.jpg"
-import saleh2 from "../img/SalehBarakat/PHOTO 9.jpg"
-import debbasHQ1 from "../img/DebasHQ/PHOTO 3.jpg"
-import debbasHQ2 from "../img/DebasHQ/PHOTO 4.jpg"
-import light1 from "../img/LIGHTING AVENUE PHOTOS/ICH_0066.jpg"
-import light2 from '../img/LIGHTING AVENUE PHOTOS/NICHE SIDE VIEW.jpg'
-import brazil1 from "../img/BRAZIL CONSULATE PHOTOS/IMG_0144.jpg"
-import brazil2 from '../img/BRAZIL CONSULATE PHOTOS/IMG_0152.jpg'
-
+import saleh1 from "../src/assets/SalehBarakat/PHOTO 3.jpg"
+import saleh2 from "../src/assets/SalehBarakat/PHOTO 9.jpg"
+import debbasHQ1 from "../src/assets/DebasHQ/PHOTO 3.jpg"
+import debbasHQ2 from "../src/assets/DebasHQ/PHOTO 4.jpg"
+import light1 from "../src/assets/LIGHTING AVENUE PHOTOS/ICH_0066.jpg"
+import light2 from '../src/assets/LIGHTING AVENUE PHOTOS/NICHE SIDE VIEW.jpg'
+import brazil1 from "../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0144.jpg"
+import brazil2 from '../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0152.jpg'
 
 //infrastructure
-import fttx1 from "../img/FTTX PHOTOS/PHOTO 2.jpg";
-import fttx2 from "../img/FTTX PHOTOS/PHOTO 8.jpg";
-import osp1 from '../img/FTTX PHOTOS/PHOTO 1.jpg';
-import osp2 from "../img/FTTX PHOTOS/PHOTO 7.jpg"
+import fttx1 from "../src/assets/FTTX PHOTOS/PHOTO 2.jpg";
+import fttx2 from "../src/assets/FTTX PHOTOS/PHOTO 8.jpg";
+import osp1 from '../src/assets/FTTX PHOTOS/PHOTO 1.jpg';
+import osp2 from "../src/assets/FTTX PHOTOS/PHOTO 7.jpg"
+
+//ourProjects
+import home1 from './assets/project-1.jpg'
+import home2 from './assets/project-2.jpg'
+import home3 from './assets/project-3.jpg'
+import home4 from './assets/project-4.jpg'
 
 
 const projectData = [
@@ -44,7 +46,7 @@ const projectData = [
       id: "tab-pane-1",
       link:"buildings",
       title: "01. Buildings",
-      image: "img/project-1.jpg",
+      image: home1,
       heading: "25 Years Of Experience In Architecture Industry",
       description:
       "MEC Consultant has been at the forefront of constructing impactful and enduring buildings that shape the urban landscape. Our portfolio includes residential developments, commercial complexes, educational institutions, and mixed-use buildings—each designed with precision, efficiency, and sustainability in mind. By combining innovative design strategies with advanced engineering solutions, we deliver spaces that meet the evolving needs of modern life while maintaining architectural excellence."
@@ -144,7 +146,7 @@ const projectData = [
       id: "tab-pane-2",
       link:"hotels",
       title: "02. Hotels",
-      image: "img/project-2.jpg",
+      image: home2,
       heading: "25 Years Of Experience In Architecture Industry",
       description:
 "Hospitality spaces require a delicate balance between comfort, luxury, and operational efficiency—and MEC Consultant excels in delivering all three. We have designed and managed the construction of diverse hotel projects, from coastal resorts and boutique inns to business-class accommodations. Our approach ensures that each hotel project is both architecturally striking and functionally exceptional, tailored to provide memorable guest experiences.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],
@@ -248,7 +250,7 @@ const projectData = [
       id: "tab-pane-3",
       link:"special-projects",
       title: "03. Special Projects",
-      image: "img/project-3.jpg",
+      image: home3,
       heading: "25 Years Of Experience In Architecture Industry",
       description:
 "Our Special Projects reflect MEC Consultant’s commitment to versatility and innovation. These one-of-a-kind endeavors often involve unconventional design requirements, historical preservation, or short-term installations that demand unique planning and execution. From restoring cultural landmarks to creating eco-friendly pavilions and immersive exhibition spaces, we take pride in our ability to adapt, invent, and deliver solutions that go beyond the typical scope of construction.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],
@@ -362,7 +364,7 @@ const projectData = [
       id: "tab-pane-4",
       link:"infrastructure",
       title: "04. Infrastructure",
-      image: "img/project-4.jpg",
+      image: home4,
       heading: "25 Years Of Experience In Architecture Industry",
       description:
 "At the core of every thriving city is a reliable and forward-thinking infrastructure system. MEC Consultant has extensive experience in developing infrastructure projects that support long-term urban and industrial growth. Our work spans from roadways and transit systems to smart city frameworks and industrial zones. We focus on sustainable, scalable solutions that enhance connectivity, safety, and quality of life for communities and businesses alike.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],

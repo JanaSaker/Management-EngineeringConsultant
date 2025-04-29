@@ -1,6 +1,10 @@
 import React from 'react';
-import CounterUp from './CounterUp'; // Import the custom CounterUp component
+import CounterUp from './CounterUp'; 
 import "../../css/style.css";
+import about1 from '../assets/AboutUs/PHOTO 9.jpg'
+import about2 from  '../assets/AboutUs/PHOTO 8.jpg'
+
+
 
 function AboutUs() {
   return (
@@ -11,8 +15,8 @@ function AboutUs() {
           <div className="row g-5">
             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
               <div className="about-img">
-                <img className="img-fluid" src="../../img/AboutUs/PHOTO 8.jpg" alt="About Image 1"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }}  />
-                <img className="img-fluid" src="../../img/AboutUs/PHOTO 9.jpg" alt="About Image 2"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
+                <img className="img-fluid" src={about1} alt="About Image 1"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }}  />
+                <img className="img-fluid" src={about2} alt="About Image 2"  style={{ objectFit: 'cover', borderRadius: '10px', marginBottom: '20px' }} />
               </div>
             </div>
             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">

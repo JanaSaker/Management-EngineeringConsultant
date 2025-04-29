@@ -11,6 +11,11 @@ import "../../lib/owlcarousel/assets/owl.theme.green.min.css"
 import "../../css/style.css"
 
 import 'owl.carousel/dist/owl.carousel.min.js';
+import carousel1 from '../../src/assets/Carousel/building.jpg'
+
+import carousel2 from '../../src/assets/Carousel/hotel.jpg'
+import carousel3 from '../../src/assets/Carousel/specialProjects.jpg'
+import carousel4 from '../../src/assets/Carousel/infrastructure.jpg'
 // import AboutUs from './AboutUs';
 
 
@@ -34,7 +39,7 @@ function HeaderCarousel() {
       const slider = [
         {
           id: 1,
-          image: "img/Carousel/building.jpg",
+          image: carousel1,
           title: " Modern Residential Villas",
           subtitle:
             "A thoughtfully designed residential community featuring contemporary villas that blend functionality with aesthetic simplicity. These homes offer comfortable living environments enhanced by clean architectural forms, warm exteriors, and efficient space planning—ideal for modern families seeking both style and practicality.",
@@ -42,7 +47,7 @@ function HeaderCarousel() {
           },
         {
           id: 2,
-          image: "img/Carousel/hotel.jpg",
+          image: carousel2,
           title: " Nature Meets Comfort",
           subtitle:
             " An intimate urban hotel that delivers tailored experiences for every guest.",
@@ -51,7 +56,7 @@ function HeaderCarousel() {
         },
         {
           id: 3,
-          image: "img/Carousel/specialProjects.jpg",
+          image: carousel3,
           title: "Executive Meeting Space",
           subtitle:
          " A sleek and functional conference room tailored for high-profile meetings and strategic planning sessions. This special project highlights MEC Consultant’s ability to design professional environments that combine elegance, acoustic control, and ergonomic comfort. It reflects our commitment to crafting spaces that empower communication, innovation, and leadership."  ,
@@ -60,7 +65,7 @@ function HeaderCarousel() {
              },
         {
           id: 4,
-          image: "img/Carousel/infrastructure.jpg",
+          image:carousel4,
           title: "Vision in Design",
           subtitle:
             " A bold, temporary structure created for international exhibition events.",
