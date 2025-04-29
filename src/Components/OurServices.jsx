@@ -19,42 +19,42 @@ const services = [
   {
     title: 'Architecture',
     description: 'Innovative and sustainable design solutions tailored to meet modern needs while preserving aesthetic integrity.',
-    image: {services1},
+    image: services1,
     icon: icoservice1,
     link: '#'
   },
   {
     title: '3D Animation',
     description: 'Realistic visualizations that bring designs to life through detailed architectural walkthroughs and animated concepts.',
-    image: {services2},
+    image: services2,
     icon: icoservice2,
     link: '#'
   },
   {
     title: 'House Planning',
     description: 'Functional and efficient layout planning customized for comfort, lifestyle, and future growth.',
-    image: {services3},
+    image: services3,
     icon: icoservice3,
     link: '#'
   },
   {
     title: 'Interior Design',
     description: 'Creative, client-focused interiors that combine style, comfort, and purposeful space usage.',
-    image: {services4},
+    image: services4,
     icon:icoservice4,
     link: '#'
   },
   {
     title: 'Renovation',
     description: 'Transforming existing spaces with strategic upgrades that enhance function, beauty, and value.',
-    image:{services5},
+    image:services5,
     icon: icoservice5,
     link: '#'
   },
   {
     title: 'Construction',
     description: 'Reliable, high-quality construction services executed with precision, professionalism, and safety.',
-    image: [services6],
+    image: services6,
     icon: icoservice6,
     link: '#'
   },
