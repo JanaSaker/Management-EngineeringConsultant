@@ -11,7 +11,7 @@ import "../../lib/owlcarousel/assets/owl.theme.green.min.css"
 import "../../css/style.css"
 
 import 'owl.carousel/dist/owl.carousel.min.js';
-import carousel1 from '../../src/assets/Carousel/building.jpg'
+import carousel1 from '../../src/assets/Carousel/PHOTO 8.jpg'
 
 import carousel2 from '../../src/assets/Carousel/hotel.jpg'
 import carousel3 from '../../src/assets/Carousel/specialProjects.jpg'
@@ -40,9 +40,9 @@ function HeaderCarousel() {
         {
           id: 1,
           image: carousel1,
-          title: " Modern Residential Villas",
+          title: " Modern Residential Spaces",
           subtitle:
-            "A thoughtfully designed residential community featuring contemporary villas that blend functionality with aesthetic simplicity. These homes offer comfortable living environments enhanced by clean architectural forms, warm exteriors, and efficient space planning—ideal for modern families seeking both style and practicality.",
+            "A thoughtfully designed community featuring contemporary residentials that blend functionality with aesthetic simplicity. These offer comfortable living environments enhanced by clean architectural forms, warm exteriors, and efficient space planning—ideal for modern families seeking both style and practicality.",
           link: "/projects/buildings",
           },
         {
