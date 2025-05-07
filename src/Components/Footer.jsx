@@ -66,9 +66,9 @@ const Footer = () => {
             <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
               &copy; <a href="#">MEC</a>, All Right Reserved.
             </div>
-            <div className="col-md-6 text-center text-md-end">
+            {/* <div className="col-md-6 text-center text-md-end">
               Designed By <a href="https://htmlcodex.com">in2info</a>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
