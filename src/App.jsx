@@ -8,10 +8,6 @@ import AboutUsPage from './Pages/AboutUsPage';
 import HomePage from './Pages/HomePage';
 import Footer from './Components/Footer';
 import ContactUs from './Pages/ContactUsPage';
-// import SpecialProjects from './Components/Projects/SpecialProjects';
-// import Infrastructure from './Components/Projects/Infrastructure';
-// import Hotels from './Components/Projects/Hotels';
-// import Buildings from './Components/Projects/Buildings';
 import Projects from './Components/Projects';
 
 function App() {
@@ -30,10 +26,6 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about-us" element={<AboutUsPage />} />
-        {/* <Route path="/projects/buildings" element={<Buildings />} />
-        <Route path="/projects/special-projects" element={<SpecialProjects />} />
-        <Route path="/projects/infrastructure" element={<Infrastructure />} />
-        <Route path="/projects/hotels" element={<Hotels />} /> */}
         <Route path="/projects/:link" element={<Projects />} />
         <Route path="/contact" element={<ContactUs />} />
       </Routes>
