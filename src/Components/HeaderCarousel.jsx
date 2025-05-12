@@ -9,12 +9,10 @@ import "../../lib/owlcarousel/assets/owl.theme.default.css"
 import "../../lib/owlcarousel/assets/owl.theme.green.css"
 import "../../lib/owlcarousel/assets/owl.theme.green.min.css"
 import "../../css/style.css"
-
 import 'owl.carousel/dist/owl.carousel.min.js';
-import carousel1 from '../../src/assets/Carousel/PHOTO 8.jpg'
-
+import carousel1 from '../../src/assets/Carousel/building.jpg'
 import carousel2 from '../../src/assets/Carousel/hotel.jpg'
-import carousel3 from '../../src/assets/Carousel/specialProjects.jpg'
+import carousel3 from '../../src/assets/Carousel/special.jpg'
 import carousel4 from '../../src/assets/Carousel/infrastructure.jpg'
 // import AboutUs from './AboutUs';
 
@@ -30,8 +28,8 @@ function HeaderCarousel() {
         items: 1,
         dots: true,
         autoplay: true,
-        autoplayTimeout: 3700,
-        autoplayHoverPause: false, 
+        autoplayTimeout: 4200,
+        autoplayHoverPause: true, 
         animateOut: 'fadeOut',
         animateIn: 'fadeIn',
 
@@ -39,39 +37,39 @@ function HeaderCarousel() {
       const slider = [
         {
           id: 1,
-          image: carousel1,
-          title: " Modern Residential Spaces",
+          image: carousel3,
+          title: "Innovative Design",
           subtitle:
-            "A thoughtfully designed community featuring contemporary residentials that blend functionality with aesthetic simplicity. These offer comfortable living environments enhanced by clean architectural forms, warm exteriors, and efficient space planning—ideal for modern families seeking both style and practicality.",
+         "This distinctive enclosed walkway showcases advanced engineering and architectural creativity, reflecting our commitment to unique, forward-thinking solutions in special-purpose structures. Every detail, from the curved framing to the polished finishes, is crafted for both function and visual impact."  ,
+         link: "/projects/special-projects",
+ 
+        },
+        {
+          id: 2,
+          image: carousel1,
+          title: "Built Brilliance",
+          subtitle:
+        "A showcase of modern architecture and clean design, this residential building project highlights minimalist elegance and functional layout. Featuring open spaces, high-quality finishes, and thoughtful detailing—from the natural wood flooring to the expansive glass elements—this project reflects our commitment to craftsmanship, innovation, and timeless aesthetics.",
           link: "/projects/buildings",
           },
         {
-          id: 2,
+          id: 3,
           image: carousel2,
-          title: " Nature Meets Comfort",
+          title: " Urban Sophistication",
           subtitle:
-            " An intimate urban hotel that delivers tailored experiences for every guest.",
+            "An urban hotel showcases sleek, contemporary design paired with thoughtful landscaping—an oasis of comfort and class, tailored for both business and leisure travelers..",
             link: "/projects/hotels",
 
         },
         {
-          id: 3,
-          image: carousel3,
-          title: "Executive Meeting Space",
-          subtitle:
-         " A sleek and functional conference room tailored for high-profile meetings and strategic planning sessions. This special project highlights MEC Consultant’s ability to design professional environments that combine elegance, acoustic control, and ergonomic comfort. It reflects our commitment to crafting spaces that empower communication, innovation, and leadership."  ,
-         link: "/projects/special-projects",
- 
-             },
-        {
           id: 4,
           image:carousel4,
-          title: "Vision in Design",
+          title: "FTTx Fiber Optic Splice Closure",
           subtitle:
-            " A bold, temporary structure created for international exhibition events.",
+            "A high-performance fiber optic splice enclosure designed for critical network infrastructure. This unit ensures secure cable management and precise fiber splicing, protecting optical connections against environmental factors. Ideal for high-speed data networks, it supports long-term durability and efficient signal transmission across major infrastructure projects.",
           link: "/projects/infrastructure",
 
-        },
+        }
       ];
       return (
         <>

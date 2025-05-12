@@ -23,22 +23,24 @@ import saleh1 from "../src/assets/SalehBarakat/PHOTO 3.jpg"
 import saleh2 from "../src/assets/SalehBarakat/PHOTO 9.jpg"
 import debbasHQ1 from "../src/assets/DebasHQ/PHOTO 3.jpg"
 import debbasHQ2 from "../src/assets/DebasHQ/PHOTO 4.jpg"
-import light1 from "../src/assets/LIGHTING AVENUE PHOTOS/ICH_0066.jpg"
-import light2 from '../src/assets/LIGHTING AVENUE PHOTOS/NICHE SIDE VIEW.jpg'
+import light1 from "../src/assets/LIGHTING AVENUE PHOTOS/light1.jpg"
+import light2 from '../src/assets/LIGHTING AVENUE PHOTOS/light2.jpg'
 import brazil1 from "../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0144.jpg"
 import brazil2 from '../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0152.jpg'
+import zportal from '../src/assets/zportalscan/zportal1.jpg'
+import zportal1 from'../src/assets/zportalscan/zportal3.jpg'
 
 //infrastructure
 import fttx1 from "../src/assets/FTTX PHOTOS/PHOTO 2.jpg";
 import fttx2 from "../src/assets/FTTX PHOTOS/PHOTO 8.jpg";
 import osp1 from '../src/assets/FTTX PHOTOS/PHOTO 1.jpg';
-import osp2 from "../src/assets/FTTX PHOTOS/PHOTO 7.jpg"
+import osp2 from "../src/assets/FTTX PHOTOS/PHOTO 7.jpg";
 
 //ourProjects
-import home1 from './assets/project-1.jpg'
-import home2 from './assets/project-2.jpg'
-import home3 from './assets/project-3.jpg'
-import home4 from './assets/project-4.jpg'
+import home1 from './assets/project-1.jpg';
+import home2 from './assets/project-2.jpg';
+import home3 from './assets/project-3.jpg';
+import home4 from './assets/project-4.jpg';
 
 
 const projectData = [
@@ -351,6 +353,13 @@ const projectData = [
             <li>Supplier: AS&E</li>
             <li>Start Date: 2014</li>
             <li>Project Duration: 6 months</li>`,
+            images:[{
+              src:zportal,
+            },
+            {
+              src:zportal1,
+              // alt:"al-hosn-2"
+            }],
           description: `
             <p>We were entrusted with the execution and handover of the civil and backbone infrastructure works for the installation of a state-of-the-art vehicle scanner at the main entrance of the Lebanese Ministry of Defense.</p>
             <p>This project required precision and strict adherence to security protocols, as it played a crucial role in enhancing the ministry’s security measures. </p>
