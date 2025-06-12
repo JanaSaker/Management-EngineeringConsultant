@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import logo from "../../src/assets/mec-logo-blue.png";
+import logo from "../../src/assets/MECLOGO (1)_page-0001.jpg";
 import '../../css/Navbar.css'
 const Navbar = () => {
   const location = useLocation(); 
@@ -9,7 +9,11 @@ const Navbar = () => {
 
   return (
     <>
-      <div className="container-fluid bg-dark p-0 wow fadeIn" data-wow-delay="0.1s">
+<div
+  className="container-fluid p-0 wow fadeIn"
+  data-wow-delay="0.1s"
+  style={{ backgroundColor: '#4472C4' }}
+>
         <div className="row gx-0 d-none d-lg-flex">
           <div className="col-lg-7 px-5 text-start">
           <div className="navbar-contact d-inline-flex align-items-center py-3 me-3">

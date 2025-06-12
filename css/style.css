@@ -433,3 +433,64 @@ h6,
 .choose-us{
     margin-top: 100px;
 }
+/* Owl Carousel Navigation Container */
+.owl-nav {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 30px;
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Arrows - permanent blue background */
+.owl-nav button.owl-prev,
+.owl-nav button.owl-next {
+  pointer-events: all;
+  background-color: #1468A5  !important;     
+  color: #fff !important;               
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);  /* Subtle shadow */
+}
+
+/* Hover effect: no background change, only animation */
+.owl-nav button.owl-prev:hover,
+.owl-nav button.owl-next:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Font Awesome arrow icons */
+.owl-nav button.owl-prev::before {
+  content: "\f104"; /* Left arrow */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+.owl-nav button.owl-next::before {
+  content: "\f105"; /* Right arrow */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+/* Responsive sizing */
+@media (max-width: 768px) {
+  .owl-nav button.owl-prev,
+  .owl-nav button.owl-next {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+  }
+}

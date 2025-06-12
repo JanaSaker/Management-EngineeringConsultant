@@ -4,9 +4,11 @@ import hosn2 from "../src/assets/AlHosn/PHOTO 4.jpg"
 import bahri1 from "../src/assets/BahriGarden/PHOTO 8.jpg"
 import bahri2 from "../src/assets/BahriGarden/PHOTO 9.jpg"
 import belle1 from "../src/assets/BelleVue/PHOTO 4.jpg"
-import belle2 from "../src/assets/BelleVue/PHOTO 7.jpg"
+import belle2 from "../src/assets/BelleVue/building.jpg"
 import van1 from "../src/assets/VanDyke/PHOTO 4.jpg"
 import van2 from "../src/assets/VanDyke/photo 7.jpg"
+import acacia1 from './assets/Acacia/Acacia1.jpg'
+import acacia2 from './assets/Acacia/Acacia2.jpg'
 
 //hotels
 import ledix1 from "../src/assets/LE DIX PHOTOS/PHOTO 1.jpg"
@@ -27,14 +29,17 @@ import light1 from "../src/assets/LIGHTING AVENUE PHOTOS/light1.jpg"
 import light2 from '../src/assets/LIGHTING AVENUE PHOTOS/light2.jpg'
 import brazil1 from "../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0144.jpg"
 import brazil2 from '../src/assets/BRAZIL CONSULATE PHOTOS/IMG_0152.jpg'
-import zportal from '../src/assets/zportalscan/zportal1.jpg'
-import zportal1 from'../src/assets/zportalscan/zportal3.jpg'
+import ainksour1 from './assets/AinKsour/AinKsour1.jpg'
+import ainksour2 from './assets/AinKsour/AinKsour2.jpg'
+
 
 //infrastructure
 import fttx1 from "../src/assets/FTTX PHOTOS/PHOTO 2.jpg";
 import fttx2 from "../src/assets/FTTX PHOTOS/PHOTO 8.jpg";
 import osp1 from '../src/assets/FTTX PHOTOS/PHOTO 1.jpg';
 import osp2 from "../src/assets/FTTX PHOTOS/PHOTO 7.jpg";
+import zportal from '../src/assets/zportalscan/zportal1.jpg'
+import zportal1 from'../src/assets/zportalscan/zportal3.jpg'
 
 //ourProjects
 import home1 from './assets/project-1.jpg';
@@ -140,6 +145,26 @@ const projectData = [
             <p>Van Dyke Residences is an impressive 13-story residential building with five basements planned to accommodate essential technical rooms, cellars, and a convenient car park. The project faced a number of challenges stemming from its distinctive characteristics.</p>
             <p>Strict local regulations imposed limitations on working hours, requiring careful scheduling to maintain efficiency without disruption. The compact plot, surrounded by old residential buildings and schools, further complicated construction logistics. Additionally, the only access route—a narrow and bustling street—posed significant constraints on plant deployment and maneuvering of machinery and equipment, making precision and coordination crucial.</p>
             <p>Despite these challenges, the project remained on track through MEC management and close monitoring to meet the deadline and pre-construction budget, subject to the fact that almost all units were sold before and during the enabling works.</p>`
+        },
+                {
+          id: 5,
+          title: "ACACIA RESIDENCES Ashrafieh Beirut – Lebanon",
+          list: `
+            <li>Ashrafieh Beirut – Lebanon</li>
+            <li>Scope: Construction Manager</li>
+            <li>Client: StruXures</li>
+            <li>Start Date: 2012</li>
+            <li>Project Duration: 24 months</li>`,
+            images:[{
+              src:acacia1,
+            },
+            {
+              src:acacia2,
+            }],
+          description: `
+            <p>Van Dyke Residences is an impressive 13-story residential building with five basements planned to accommodate essential technical rooms, cellars, and a convenient car park. The project faced a number of challenges stemming from its distinctive characteristics.</p>
+            <p>Strict local regulations imposed limitations on working hours, requiring careful scheduling to maintain efficiency without disruption. The compact plot, surrounded by old residential buildings and schools, further complicated construction logistics. Additionally, the only access route—a narrow and bustling street—posed significant constraints on plant deployment and maneuvering of machinery and equipment, making precision and coordination crucial.</p>
+            <p>Despite these challenges, the project remained on track through MEC management and close monitoring to meet the deadline and pre-construction budget, subject to the fact that almost all units were sold before and during the enabling works.</p>`
         }
       ]
       
@@ -216,9 +241,12 @@ const projectData = [
               src:leroyaldb2,
             }],
           description: `
-            <p>The project entailed the comprehensive rehabilitation of 42 elegantly furnished one- and two-bedroom apartments, all while ensuring that Le Royal Hotel remained fully operational.</p>
-            <pBeyond the residential upgrades, the project also involved the transformation of a first-basement car park into the Ruby Ballroom, an event space designed to accommodate up to 300 guests. This conversion posed significant construction challenges, requiring a carefully phased approach to minimize disruption. The process involved reconfiguring the parking area, relocating existing technical rooms, and rerouting critical hotel infrastructure while ensuring maximum clear height—all executed with precision to maintain hotel operations.</p>
-            <p>As supervisors and contract administrators, we ensured that every phase was executed smoothly in accordance with the contractual requirements, balancing construction progress with the hotel’s commitment to uninterrupted service in coordination between the ID, the hotel operator, the main contractor, and the owner's subcontractors. </p>`
+            <p>The Acacia Residences is located in the Sodeco sector of Ashrafieh, close to numerous retails, leisure spots and nightlife hubs.</p>
+            <p>The building is a medium-rise structure consisting of five basements dedicated to car parks, cellars, and technical areas, along with 14 upper floors. Each floor accommodates three apartments of varying sizes, designed with a flexible layout of adjustable internal partitions that allows different combinations to suit various tastes and requirements.</p>
+            <p>MEC role as Construction Manager encompassed the full lifecycle of the project. During the pre-construction phase, we collaborated with the design team, prepared tender documents for various work packages, assisted in the bid award process, and developed the baseline programme and cash flow projections. </p>
+            <p>In the construction phase, we were responsible for overseeing work progress, ensuring quality control, managing cost and time, and acting as the client's representative on site.
+Our involvement extended into the defects liability period, where we conducted inspections, coordinated repairs, and, on several occasions, responded to post-handover queries and resolved technical issues beyond contract closure.
+</p>`
         },
         {
           id: 4,
@@ -307,8 +335,7 @@ const projectData = [
             <li>Scope: Construction Manager</li>
             <li>Client: Brazil Embassy</li>
             <li>Start Date: 2023</li>
-            <li>Project Duration: 6months</li>
-            <li>Project Cost: $</li>`,
+            <li>Project Duration: 6months</li>`,
             images:[{
               src:brazil1,
             },
@@ -323,6 +350,38 @@ const projectData = [
         },
         {
           id: 4,
+          title: "Ain Ksour Villa – Mount Lebanon, Lebanon",
+          list: `
+            <li>Mount Lebanon, Lebanon</li>
+            <li>Scope: Construction Manager</li>
+            <li>Client: Mr Rabih Ali</li>
+            <li>Start Date: 2020</li>
+            <li>Project Duration: 12 months</li>`,
+            images:[{
+             src:ainksour1,
+            },
+            {
+              src:ainksour2,
+            }],
+          description: `
+  <p>
+    Ain Ksour Villa is a traditional Lebanese home with two 200m² floors, originally connected only from the outside. MEC was tasked with its full rehabilitation, focusing on a modern interior redesign while preserving its historic facades and authentic character.
+  </p>
+
+  <p>
+    The renovation included removing cement block partitions and two shear walls. Steel beams and columns were added to open up the layout, and a new internal staircase was built to link the floors and improve flow.
+  </p>
+
+  <p>
+    All architectural elements were restored using quality materials. The stone facade was sandblasted, joints repaired, and treated with a transparent water-repellent. Original arcades were kept, and old metal doors and windows were replaced with insulated aluminum frames.
+  </p>
+
+  <p>
+    Electrical and plumbing systems were fully upgraded. Solar panels with battery backup and a standby generator were added to ensure continuous power and sustainability.
+  </p>`
+        },
+                {
+          id: 5,
           title: "Saleh Barakat Art Gallery – Beirut, Lebanon",
           list: `
             <li>Clemenceau – Beirut - Lebanon</li>
@@ -342,30 +401,6 @@ const projectData = [
             <p>Nestled near Downtown Beirut, this gallery was once a vibrant theater, occupying both the ground and basement floors of an existing building. Numerous dispositioning, repartitioning, internal and external modifications and slab restructuring were necessary to carefully adapt the space to suit its new artistic purpose and transform it into a modern art space.</p>
             <p>Our scope involved managing the construction of these changes ensuring every architectural, structural, and mechanical detail was completed to the highest standards in compliance with the ID design. Given the tight timeline, our team worked in two shifts to bring this vision to life, delivering a fully renovated gallery guaranteeing quality and durability.
             </p>`
-        },
-        {
-          id: 5,
-          title: "Z – PORTAL VEHICLE SCANNER ",
-          list: `
-            <li> Yarze – Lebanon</li>
-            <li>Scope: Contrator</li>
-            <li>Client: Al Hamra Group</li>
-            <li>Supplier: AS&E</li>
-            <li>Start Date: 2014</li>
-            <li>Project Duration: 6 months</li>`,
-            images:[{
-              src:zportal,
-            },
-            {
-              src:zportal1,
-              // alt:"al-hosn-2"
-            }],
-          description: `
-            <p>We were entrusted with the execution and handover of the civil and backbone infrastructure works for the installation of a state-of-the-art vehicle scanner at the main entrance of the Lebanese Ministry of Defense.</p>
-            <p>This project required precision and strict adherence to security protocols, as it played a crucial role in enhancing the ministry’s security measures. </p>
-            <p>Every phase was carried out with meticulous planning and execution, ensuring non interrupted traffic flow to the ministry while maintaining the highest standards of quality and security.
-            </p>
-            <p>Through our commitment to excellence, we successfully delivered a critical security infrastructure upgrade.</p>`
         }
       ]
     },
@@ -421,6 +456,30 @@ const projectData = [
             <p>Execution was conducted in a difficult landscape of different actors with overlapping responsibilities in monitoring and approvals. Additionally, coordination with municipalities and utility agencies presented further challenges, requiring meticulous planning and collaboration. Unforeseen disruptions due to the financial collapse and the COVID-19 pandemic put significant strains on operations creating constraints on procurement and logistics.</p>
             <p>Despite these difficulties and through adaptive execution and mitigating delay planning the project progressed efficiently and deployment of fiber optic was successful in different places.</p>`
         },
+        {
+          id: 3,
+          title: "Z – PORTAL VEHICLE SCANNER ",
+          list: `
+            <li> Yarze – Lebanon</li>
+            <li>Scope: Contrator</li>
+            <li>Client: Al Hamra Group</li>
+            <li>Supplier: AS&E</li>
+            <li>Start Date: 2014</li>
+            <li>Project Duration: 6 months</li>`,
+            images:[{
+              src:zportal,
+            },
+            {
+              src:zportal1,
+              // alt:"al-hosn-2"
+            }],
+          description: `
+            <p>We were entrusted with the execution and handover of the civil and backbone infrastructure works for the installation of a state-of-the-art vehicle scanner at the main entrance of the Lebanese Ministry of Defense.</p>
+            <p>This project required precision and strict adherence to security protocols, as it played a crucial role in enhancing the ministry’s security measures. </p>
+            <p>Every phase was carried out with meticulous planning and execution, ensuring non interrupted traffic flow to the ministry while maintaining the highest standards of quality and security.
+            </p>
+            <p>Through our commitment to excellence, we successfully delivered a critical security infrastructure upgrade.</p>`
+        }
       ]
     },
   ];
