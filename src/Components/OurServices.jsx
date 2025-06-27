@@ -17,35 +17,35 @@ import services6 from '../../src/assets/service/service-6.jpg'
 
 const services = [
   {
-    title: 'Architecture',
+    title: 'Tendering & Procurement',
     description: 'Innovative and sustainable design solutions tailored to meet modern needs while preserving aesthetic integrity.',
     image: services1,
     icon: icoservice1,
     link: '#'
   },
   {
-    title: '3D Animation',
+    title: 'Supervision & Contract Administration',
     description: 'Realistic visualizations that bring designs to life through detailed architectural walkthroughs and animated concepts.',
     image: services2,
     icon: icoservice2,
     link: '#'
   },
   {
-    title: 'House Planning',
+    title: 'Project & Construction Management',
     description: 'Functional and efficient layout planning customized for comfort, lifestyle, and future growth.',
     image: services3,
     icon: icoservice3,
     link: '#'
   },
   {
-    title: 'Interior Design',
+    title: 'Client Representation',
     description: 'Creative, client-focused interiors that combine style, comfort, and purposeful space usage.',
     image: services4,
     icon:icoservice4,
     link: '#'
   },
   {
-    title: 'Renovation',
+    title: 'Claims & Delay Analysis',
     description: 'Transforming existing spaces with strategic upgrades that enhance function, beauty, and value.',
     image:services5,
     icon: icoservice5,
@@ -66,7 +66,7 @@ const OurServices = () => {
       <div className="container">
         <div className="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style={{ maxWidth: '600px' }}>
           <h4 className="section-title">Our Services</h4>
-          <h1 className="display-5 mb-4">We Focused On Modern Architecture And Interior Design</h1>
+          <h1 className="display-5 mb-4">We Focused On Modern Architecture</h1>
         </div>
         <div className="row g-4">
           {services.map((service, index) => (

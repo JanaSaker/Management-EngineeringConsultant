@@ -20,11 +20,10 @@ function AboutUs() {
               </div>
             </div>
             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
-              <h4 className="section-title">About Us</h4>
-              <h1 className="display-5 mb-4">A Creative Architecture Agency For Your Dream Home</h1>
+              <h4 className="section-title">Who we are?</h4>
+              <h1 className="display-5 mb-4">A Creative Architecture / Project Management For Your Dream Projects</h1>
               <p>
-                At MEC, we blend creativity with technical excellence to turn your ideas into beautifully built realities.
-                From modern homes to visionary commercial spaces, we’re your partner in design, planning, and execution.
+               Since our founding in 2001, MEC has grown into a trusted name in engineering consultancy, contract administration, and project management. With a solid track record in delivering complex and multidisciplinary construction projects across residential, commercial, hospitality, and infrastructure sectors, we bring over two decades of expertise to every client we serve—locally and internationally.
               </p>
               <ul className="mb-4">
                 <li><strong>Client-First:</strong> Your vision leads the way—we make it happen.</li>

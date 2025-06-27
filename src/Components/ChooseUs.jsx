@@ -30,26 +30,17 @@ const ChooseUs = () => {
       <div className="container">
         <div className="row g-5">
           <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-            <h4 className="section-title">Why Choose Us!</h4>
+            <h4 className="section-title">What We do?</h4>
             <h1 className="display-5 mb-4">Why You Should Trust Us? Learn More About Us!</h1>
             <p className="mb-4">
-            At MEC, we are committed to delivering innovative, technically proficient, and strategically planned solutions 
-              that ensure the successful execution of projects across a wide range of sectors. 
-              Our services span the entire project lifecycle: from feasibility studies, design, and bid assessments to risk evaluations, 
-              construction supervision, and quality control—each phase managed to the highest standards.            </p>
-            <div className="row g-4">
-              {features.map((feature, index) => (
-                <div className="col-12" key={index}>
-                  <div className="d-flex align-items-start">
-                    <img className="flex-shrink-0" src={feature.icon} alt="Icon" />
-                    <div className="ms-4">
-                      <h3>{feature.title}</h3>
-                      <p className="mb-0">{feature.description}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
+         At MEC, we deliver end-to-end services throughout the project lifecycle—from feasibility and design review to bid evaluation, construction supervision, and quality control. We apply strategic insight, technical rigor, and industry best practices to ensure our clients’ goals are achieved on time and within budget. For small to mid-sized projects… </p>
+            <p className="mb-4">
+           Driven by a team of experienced engineers, consultants, and project managers, MEC is built on a foundation of technical excellence and a deep understanding of the industry. We thrive on solving challenges, maximizing value, and transforming complexity into clarity.
+            </p>
+            <p className="mb-4">
+              MEC operates on the core values of Integrity, Excellence, Client Focus, and Reliability. These principles define our relationships, shape our decisions, and fuel our long-term client partnerships. We do not just manage projects.
+              </p>
+
           </div>
           <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
             <div className="feature-img">
