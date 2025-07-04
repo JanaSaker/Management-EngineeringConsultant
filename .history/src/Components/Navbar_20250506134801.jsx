@@ -50,52 +50,55 @@ const Navbar = () => {
           </div>
         </div>
       </div>
-      <nav className="navbar navbar-expand-lg bg-white navbar-light sticky-top py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
-        <Link to="/" className="navbar-brand ms-4 ms-lg-0">
-          <img className='logo-image' alt='logo' src={logo} />
-        </Link>
-        <button
-          type="button"
-          className="navbar-toggler me-4"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarCollapse"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
-        <div className="collapse navbar-collapse" id="navbarCollapse">
-          <div className="navbar-nav ms-auto p-4 p-lg-0">
-            <Link to="/" className={`nav-item nav-link ${isActive("/")}`}>
-              Home
-            </Link>
-            <Link to="/about-us" className={`nav-item nav-link ${isActive("/about-us")}`}>
-              About
-            </Link>
-            <div className="nav-item dropdown">
-              <a href="#" className="nav-link dropdown-toggle" data-bs-toggle="dropdown">
-                Projects
-              </a>
-              <div className="dropdown-menu border-0 m-0">
-                <Link to="/projects/buildings" className={`dropdown-item ${isActive("/buildings")}`}>
-                  Buildings                
-                  </Link>
-                <Link to="/projects/hotels" className={`dropdown-item ${isActive("/hotels")}`}>
-                Hotels
-                </Link>
-                <Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special Projects")}`}>
-                  Special Projects
-                </Link>
-                <Link to="/projects/infrastructure" className={`dropdown-item ${isActive("/infrastructure")}`}>
-                  Infrastructure
-                </Link>
-               
-              </div>
-            </div>
-            <Link to="/contact" className={`nav-item nav-link ${isActive("/contact")}`}>
-              Contact
-            </Link>
-          </div>
-        </div>
-      </nav>
+<nav className="navbar bg-white navbar-light sticky-top py-3 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+  <div className="container-fluid d-flex flex-wrap align-items-center justify-content-between">
+    
+    {/* Logo */}
+    <Link to="/" className="navbar-brand d-flex align-items-center mb-2 mb-lg-0">
+      <img src={logo} alt="logo" className="logo-image" style={{ height: '50px', objectFit: 'contain' }} />
+    </Link>
+
+    {/* Toggle Button */}
+    <button
+      className="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarCollapse"
+      aria-controls="navbarCollapse"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span className="navbar-toggler-icon"></span>
+    </button>
+
+    {/* Nav Menu */}
+    <div className="collapse navbar-collapse flex-grow-1" id="navbarCollapse">
+      <ul className="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center">
+        <li className="nav-item">
+          <Link to="/" className={`nav-link ${isActive("/")}`}>Home</Link>
+        </li>
+        <li className="nav-item">
+          <Link to="/about-us" className={`nav-link ${isActive("/about-us")}`}>About</Link>
+        </li>
+        <li className="nav-item dropdown">
+          <a href="#" className="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Projects
+          </a>
+          <ul className="dropdown-menu">
+            <li><Link to="/projects/buildings" className={`dropdown-item ${isActive("/buildings")}`}>Buildings</Link></li>
+            <li><Link to="/projects/hotels" className={`dropdown-item ${isActive("/hotels")}`}>Hotels</Link></li>
+            <li><Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special Projects")}`}>Special Projects</Link></li>
+            <li><Link to="/projects/infrastructure" className={`dropdown-item ${isActive("/infrastructure")}`}>Infrastructure</Link></li>
+          </ul>
+        </li>
+        <li className="nav-item">
+          <Link to="/contact" className={`nav-link ${isActive("/contact")}`}>Contact</Link>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
     </>
   );
 };

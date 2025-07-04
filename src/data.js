@@ -52,9 +52,9 @@ const projectData = [
     {
       id: "tab-pane-1",
       link:"buildings",
-      title: "01. Buildings",
+      title: "Buildings",
       image: home1,
-      heading: "25 Years Of Experience In Architecture Industry",
+      heading: "25 Years Of Experience Of Consulting Expertise",
       description:
       "MEC Consultant has been at the forefront of constructing impactful and enduring buildings that shape the urban landscape. Our portfolio includes residential developments, commercial complexes, educational institutions, and mixed-use buildings—each designed with precision, efficiency, and sustainability in mind. By combining innovative design strategies with advanced engineering solutions, we deliver spaces that meet the evolving needs of modern life while maintaining architectural excellence."
 
@@ -172,9 +172,9 @@ const projectData = [
     {
       id: "tab-pane-2",
       link:"hotels",
-      title: "02. Hotels",
+      title: "Hotels",
       image: home2,
-      heading: "25 Years Of Experience In Architecture Industry",
+      heading: "25 Years Of Experience Of Consulting Expertise",
       description:
 "Hospitality spaces require a delicate balance between comfort, luxury, and operational efficiency—and MEC Consultant excels in delivering all three. We have designed and managed the construction of diverse hotel projects, from coastal resorts and boutique inns to business-class accommodations. Our approach ensures that each hotel project is both architecturally striking and functionally exceptional, tailored to provide memorable guest experiences.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],
          projects: [
@@ -279,9 +279,9 @@ Our involvement extended into the defects liability period, where we conducted i
     {
       id: "tab-pane-3",
       link:"special-projects",
-      title: "03. Special Projects",
+      title: "Special Projects",
       image: home3,
-      heading: "25 Years Of Experience In Architecture Industry",
+      heading: "25 Years Of Experience Of Consulting Expertise",
       description:
 "Our Special Projects reflect MEC Consultant’s commitment to versatility and innovation. These one-of-a-kind endeavors often involve unconventional design requirements, historical preservation, or short-term installations that demand unique planning and execution. From restoring cultural landmarks to creating eco-friendly pavilions and immersive exhibition spaces, we take pride in our ability to adapt, invent, and deliver solutions that go beyond the typical scope of construction.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],
       projects: [
@@ -407,9 +407,9 @@ Our involvement extended into the defects liability period, where we conducted i
     {
       id: "tab-pane-4",
       link:"infrastructure",
-      title: "04. Infrastructure",
+      title: "Infrastructure",
       image: home4,
-      heading: "25 Years Of Experience In Architecture Industry",
+      heading: "25 Years Of Experience Of Consulting Expertise",
       description:
 "At the core of every thriving city is a reliable and forward-thinking infrastructure system. MEC Consultant has extensive experience in developing infrastructure projects that support long-term urban and industrial growth. Our work spans from roadways and transit systems to smart city frameworks and industrial zones. We focus on sustainable, scalable solutions that enhance connectivity, safety, and quality of life for communities and businesses alike.",      features: ["Design Approach", "Innovative Solutions", "Project Management"],
       projects: [

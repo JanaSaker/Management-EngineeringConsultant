@@ -25,8 +25,8 @@ letter-spacing: 5px;
   align-items: flex-start;
   background-color: #ffffff;
   gap: 3%;
-  padding-left: 20%;
-  padding-right:20% ;
+  padding-left: 10%;
+  padding-right:10% ;
   align-items: stretch; 
 }
 .contact-box-left {
@@ -55,15 +55,13 @@ letter-spacing: 5px;
 
 .contact-links:hover {
   color: rgb(131, 127, 127) !important;
-  transform: scale(1.05);  /* Slightly increase size for hover */
-
-
+  transform: scale(1.05); 
 }
 
 .contact-img {
   width: 60px;
   height: 60px;
-  background-color: #4A81B5; /* for now */
+  background-color: #4A81B5; 
   align-self: center;
   display: flex;
   justify-content: center;
@@ -73,14 +71,14 @@ letter-spacing: 5px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 2vh;
+  gap: 3.6vh;
   width: 50%;
   height: 100%;
   align-items: stretch;
 }
 .contact-paragraph,
 .contact-text {
-  font-size: 1.4vh;
+  font-size: 1.7vh;
 }
 .contact-info {
   font-weight: 900;
@@ -202,7 +200,7 @@ background-color: rgb(112, 154, 193);
 
 @media (max-width: 768px) {
   .contact-container {
-    flex-direction: column-reverse; /* Puts right box above the left */
+    flex-direction: column-reverse; 
 
   }
 
@@ -218,6 +216,15 @@ background-color: rgb(112, 154, 193);
   .contact-title-1,
   .contact-title-2{
    font-size: 2.4vh;
+   width: 80%;
+   text-align: center;
     }
-
+a.contact-links{
+  font-size: 1.6vh;
+}
+.contact-img {
+  width: 40px;
+  height: 50px;
+ 
+}
 }

@@ -31,12 +31,12 @@ const Footer = () => {
               <a className="btn-link text-white" href="mailto:info@mecconsultant.com">info@mecconsultant.com</a>
             </div>
             <div className="d-flex pt-2">
-              <a className="btn btn-square btn-outline-light me-2" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+              {/* <a className="btn btn-square btn-outline-light me-2" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-facebook-f"></i>
               </a>
               <a className="btn btn-square btn-outline-light" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
                 <i className="fab fa-instagram"></i>
-              </a>
+              </a> */}
             </div>
           </div>
 
@@ -60,18 +60,31 @@ const Footer = () => {
       </div>
 
       {/* Copyright Section */}
-      <div className="container-fluid copyright">
-        <div className="container">
-          <div className="row">
-            <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
-              &copy; <a href="#">MEC</a>, All Right Reserved.
-            </div>
-            {/* <div className="col-md-6 text-center text-md-end">
-              Designed By <a href="https://htmlcodex.com">in2info</a>
-            </div> */}
-          </div>
+<div className="container-fluid copyright py-3">
+  <div className="container">
+    <div className="row">
+      <div className="col-12 d-flex flex-column flex-md-row justify-content-between align-items-center">
+        
+        {/* Left Side: Copyright */}
+        <div className="text-center text-md-start mb-2 mb-md-0" style={{ fontSize: "13px" }}>
+          &copy; 2025 <a href="#" className="no-hover-color">copyright MEC </a>- Management and Engineering Consultant s.a.r.l.
         </div>
+
+        {/* Right Side: Site Manager */}
+        <div className="text-center text-md-end" style={{ fontSize: "13px" }}>
+          SITE<span className="manager-bold">MANAGER</span> V4.0
+          <a href="http://www.in2info.com/" className="ms-1">
+            <img src="../../img/in2info-Logo.png" style={{ height: "10px", width: "auto" }} alt="in2info logo" />
+          </a>
+        </div>
+
       </div>
+    </div>
+  </div>
+</div>
+
+
+
     </div>
   );
 };

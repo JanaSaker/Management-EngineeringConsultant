@@ -5,6 +5,16 @@
   
   /* Hover effect */
   .btn-link:hover {
-    transform: scale(1.05);  /* Slightly increase size for hover */
+    transform: scale(1.01);  /* Slightly increase size for hover */
     color: grey;
+  }
+ 
+  .no-hover-color:hover{
+    color: aliceblue !important;
+  }
+  .manager-bold{
+    font-weight: 900;
+  }
+  .footer-copyright{
+    font-size: 13px;
   }

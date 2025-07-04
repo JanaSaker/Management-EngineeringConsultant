@@ -6,7 +6,7 @@ import icon3 from '../assets/icon/icon-4.png'
 
 function Feature() {
   return (
-    <div className="container-xxl py-5">
+    <div className="container-xxl py-1">
     <div className="container pt-5 animated fadeInUp">
       <div className="row g-4">
         <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">

@@ -302,7 +302,7 @@ h6,
 .about-img::before,
 .feature-img::before {
     position: absolute;
-    content: "";
+    content: "\003E";
     width: 60%;
     height: 80%;
     top: 10%;
@@ -426,9 +426,7 @@ h6,
     background-color: rgb(14, 2, 80);
 }
 
-.logo-image{
-    width: 350px;
-}
+
 
 .choose-us{
     margin-top: 100px;
@@ -456,7 +454,7 @@ h6,
   border-radius: 50%;
   width: 60px;
   height: 60px;
-  font-size: 28px;
+  /* font-size: 1000px; */
   font-weight: bold;
   display: flex;
   align-items: center;
@@ -474,23 +472,66 @@ h6,
 
 /* Font Awesome arrow icons */
 .owl-nav button.owl-prev::before {
-  content: "\f104"; /* Left arrow */
   font-family: "Font Awesome 6 Free";
-  font-weight: 900;
+    font-weight: 900;
+/* content: "<"; */
+font-size: 17px;
+width: 10px;
 }
 
 .owl-nav button.owl-next::before {
-  content: "\f105"; /* Right arrow */
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
+  /* content: ">"; */
+font-size: 17px;
+width: 10px;
+
+}
+.owl-prev,
+.owl-next {
+    width: 50px !important;
+    height: 53px !important;
+    font-size: 26px !important;
+
+  }
+@media (max-width: 768px) {
+  .owl-nav{
+display: none;
+  }
+  .logo-image{
+    width: 230px;
+  }
+    .projects .row:nth-child(even) .col-lg-6:first-child {
+    order: 2; /* Move image section after text */
+  }
+
+  /* For rows with odd ID (Text left, Image right) */
+  .projects .row:nth-child(odd) .col-lg-6:last-child {
+    order: 2; /* Move image section after text */
+  }
 }
 
-/* Responsive sizing */
-@media (max-width: 768px) {
-  .owl-nav button.owl-prev,
-  .owl-nav button.owl-next {
-    width: 48px;
-    height: 48px;
-    font-size: 22px;
+@media (max-width: 991.98px) {
+  /* Even rows: move image after text */
+  .projects .row:nth-child(even) .col-lg-6:first-child {
+    order: 2;
   }
+
+  /* Odd rows: move image after text */
+  .projects .row:nth-child(odd) .col-lg-6:last-child {
+    order: 2;
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Optional: lock both scroll directions */
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100vw;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }
