@@ -474,7 +474,7 @@ h6,
 .owl-nav button.owl-prev::before {
   font-family: "Font Awesome 6 Free";
     font-weight: 900;
-/* content: "<"; */
+content: "<";
 font-size: 17px;
 width: 10px;
 }
@@ -482,7 +482,7 @@ width: 10px;
 .owl-nav button.owl-next::before {
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
-  /* content: ">"; */
+  content: ">";
 font-size: 17px;
 width: 10px;
 

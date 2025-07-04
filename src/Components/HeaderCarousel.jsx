@@ -26,7 +26,7 @@ function HeaderCarousel() {
         margin: 10,
         nav: true,
         items: 1,
-        dots: true,
+        dots: false,
         autoplay: true,
         autoplayTimeout: 4200,
         autoplayHoverPause: true, 
