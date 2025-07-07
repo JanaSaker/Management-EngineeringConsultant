@@ -465,12 +465,15 @@ width: 10px;
 
   }
 @media (max-width: 768px) {
+    .navbar-brand{
+        width: 60%;
+    }
   .owl-nav{
 display: none;
   }
   .logo-image{
-    width:190px;
-  }
+width:100% 
+ }
     .projects .row:nth-child(even) .col-lg-6:first-child {
     order: 2; 
   }
