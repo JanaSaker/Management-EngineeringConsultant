@@ -40,7 +40,7 @@ function Projects() {
       </div>
 
       {/* Projects Section */}
-      <div className="container-xxl py-5 animated fadeInUp">
+      <div className="container-xxl py-0 animated fadeInUp">
         <div className="container projects">
           {filteredProjects.map(project => (
             <div className="row py-5 g-5" key={project.id}>
