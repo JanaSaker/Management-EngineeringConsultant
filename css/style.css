@@ -466,7 +466,7 @@ width: 10px;
   }
 @media (max-width: 768px) {
     .navbar-brand{
-        width: 60%;
+        width: 78%;
     }
   .owl-nav{
 display: none;
