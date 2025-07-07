@@ -1,4 +1,5 @@
 import "../../css/footer.css";
+import in2infologo from"../../img/in2info-Logo.png"
 
 const Footer = () => {
   return (
@@ -74,7 +75,7 @@ const Footer = () => {
         <div className="text-center text-md-end" style={{ fontSize: "13px" }}>
           SITE<span className="manager-bold">MANAGER</span> V4.0
           <a href="http://www.in2info.com/" className="ms-1">
-            <img src="../../img/in2info-Logo.png" style={{ height: "10px", width: "auto" }} alt="in2info logo" />
+            <img src={in2infologo} style={{ height: "10px", width: "auto" }} alt="in2info logo" />
           </a>
         </div>
 
