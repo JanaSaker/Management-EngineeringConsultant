@@ -26,10 +26,13 @@
 
 @media (max-width: 991.98px) {
   .navbar-logo {
-    flex: 0 0 90%;
-    max-width: 90%;
+    flex: 0 0 75%;
+    max-width: 80%;
   }
-
+.navbar-nav .nav-link,
+  .navbar-nav .dropdown-item {
+    font-size: 1.1rem; /* Adjust as needed */
+  }
   .navbar-links {
     flex: 0 0 10%;
     max-width: 10%;
