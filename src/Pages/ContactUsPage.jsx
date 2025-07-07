@@ -64,14 +64,14 @@ export default function ContactUs() {
         <div className="container py-5">
           <h1 className="display-1 text-white animated slideInDown">Contact Us</h1>
           <nav aria-label="breadcrumb animated slideInDown">
-            <ol className="breadcrumb text-uppercase mb-0">
+            {/* <ol className="breadcrumb text-uppercase mb-0">
               <li className="breadcrumb-item">
                 <Link className="text-white" to="/">Home</Link>
               </li>
               <li className="breadcrumb-item text-primary active" aria-current="page">
                 Contact
               </li>
-            </ol>
+            </ol> */}
           </nav>
         </div>
       </div>

@@ -17,6 +17,7 @@ letter-spacing: 5px;
   font-weight: 900;
   width: 25%;
   text-align: center;
+  color: black;
 }
 .contact-container {
   display: flex;
@@ -215,12 +216,7 @@ background-color: rgb(112, 154, 193);
   height: 10%;
  }
 
-  .contact-title-1,
-  .contact-title-2{
-   font-size: 2.4vh;
-   width: 80%;
-   text-align: center;
-    }
+
 a.contact-links{
   font-size: 1.6vh;
 }
@@ -247,15 +243,19 @@ a.contact-links{
     height: 10%;
   }
 
-  .contact-title-1,
+  .contact-title-1{
+      font-size: 2.2vh;
+    width: 80%;
+    text-align: center
+  }
   .contact-title-2 {
-    font-size: 2.4vh;
+    font-size: 3vh;
     width: 80%;
     text-align: center;
   }
 
   a.contact-links {
-    font-size: 1.8vh;
+    font-size: 2vh;
   }
 
   .contact-img {

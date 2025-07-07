@@ -1,30 +1,70 @@
-.navbar-contact {
-    font-size: 0.95rem;
+.navbar-row {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  flex: 0 0 55%;
+  max-width: 55%;
+}
+  .logo-image {
+    width: 40%;
   }
-  
-  .navbar-contact-link {
-    color: #ffffff;
-    text-decoration: none;
-    transition: color 0.3s ease, text-decoration 0.3s ease;
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 0 45%;
+  max-width: 45%;
+  font-size: large;
+
+}
+
+@media (max-width: 991.98px) {
+  .navbar-logo {
+    flex: 0 0 90%;
+    max-width: 90%;
   }
-  
-  .navbar-contact-link:hover {
-    color: #c8cacd; 
-    text-decoration: underline;
+
+  .navbar-links {
+    flex: 0 0 10%;
+    max-width: 10%;
   }
-  
-  .navbar-contact-icon {
-    color: #ffffff;
-    font-size: 1.2rem;
+
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 999;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
   }
-  
-  .navbar-contact-separator {
-    margin: 0 0.5rem;
-    opacity: 0.7;
+
+  .navbar-collapse.collapse.show {
+    display: block;
+    animation: slideDown 0.3s ease-out;
   }
-  .navbar-toggler-icon{
-    font-size: 14px;
+
+  .navbar-nav {
+    flex-direction: column !important;
+    text-align: start;
+    padding: 1rem;
   }
- .logo-image{
-    width: 57%;
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    width: 100%;
+  }
+
+  .logo-image {
+    width: 100%;
+  }
 }

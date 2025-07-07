@@ -26,65 +26,62 @@ const Navbar = () => {
               </div>
             </div>
           </div>
-          <div className="col-lg-5 px-5 text-end">
-            {/* <div className="h-100 d-inline-flex align-items-center">
-              <a className="btn btn-sm-square btn-outline-light me-1" href="#"><i className="fab fa-facebook-f"></i></a>
-              <a className="btn btn-sm-square btn-outline-light me-0" href="#"><i className="fab fa-instagram"></i></a>
-            </div> */}
-          </div>
+          <div className="col-lg-5 px-5 text-end"></div>
         </div>
       </div>
 
       {/* Main Navbar */}
-<nav className="navbar navbar-expand-lg bg-white navbar-light sticky-top navbar-custom px-lg-5">
-        <div className="container-fluid">
-          <Link to="/" className="navbar-brand">
-            <img
-              src={logo}
-              alt="logo"
-              className="logo-image"
-            />
-          </Link>
+      <nav className="navbar navbar-expand-lg bg-white navbar-light sticky-top navbar-custom px-lg-5">
+      <div className="container-fluid">
+  <div className="navbar-row d-flex w-100 align-items-center justify-content-between flex-wrap">
+    {/* Logo Section */}
+    <div className="navbar-logo d-flex align-items-center">
+      <Link to="/" className="navbar-brand w-100">
+        <img src={logo} alt="logo" className="logo-image" />
+      </Link>
+    </div>
 
-          {/* Toggle Button */}
- <button
-  className="navbar-toggler"
-  type="button"
-  data-bs-toggle="collapse"
-  data-bs-target="#navbarCollapse"
-  aria-controls="navbarCollapse"
-  aria-expanded="false"
-  aria-label="Toggle navigation"
-  style={{ border: "none", boxShadow: "none" }}
->
-  <span className="navbar-toggler-icon"></span>
-</button>
+    {/* Toggle + Nav Links Section */}
+    <div className="navbar-links d-flex align-items-center justify-content-end">
+      <button
+        className="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+        style={{ border: "none", boxShadow: "none" }}
+      >
+        <span className="navbar-toggler-icon"></span>
+      </button>
 
-
-          {/* Collapsible Menu */}
-          <div className="collapse navbar-collapse" id="navbarCollapse">
-            <ul className="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center text-center text-lg-start">
-              <li className="nav-item">
-                <Link to="/" className={`nav-link ${isActive("/")}`}>Home</Link>
-              </li>
-              <li className="nav-item">
-                <Link to="/about-us" className={`nav-link ${isActive("/about-us")}`}>About</Link>
-              </li>
-              <li className="nav-item dropdown">
-                <a href="#" className="nav-link dropdown-toggle" data-bs-toggle="dropdown">Projects</a>
-                <ul className="dropdown-menu">
-                  <li><Link to="/projects/buildings" className={`dropdown-item ${isActive("/buildings")}`}>Buildings</Link></li>
-                  <li><Link to="/projects/hotels" className={`dropdown-item ${isActive("/hotels")}`}>Hotels</Link></li>
-                  <li><Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special-projects")}`}>Special Projects</Link></li>
-                  <li><Link to="/projects/infrastructure" className={`dropdown-item ${isActive("/infrastructure")}`}>Infrastructure</Link></li>
-                </ul>
-              </li>
-              <li className="nav-item">
-                <Link to="/contact" className={`nav-link ${isActive("/contact")}`}>Contact</Link>
-              </li>
+      <div className="collapse navbar-collapse" id="navbarCollapse">
+        <ul className="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center text-center text-lg-start">
+          <li className="nav-item">
+            <Link to="/" className={`nav-link ${isActive("/")}`}>Home</Link>
+          </li>
+          <li className="nav-item">
+            <Link to="/about-us" className={`nav-link ${isActive("/about-us")}`}>About</Link>
+          </li>
+          <li className="nav-item dropdown">
+            <a href="#" className="nav-link dropdown-toggle" data-bs-toggle="dropdown">Projects</a>
+            <ul className="dropdown-menu">
+              <li><Link to="/projects/buildings" className={`dropdown-item ${isActive("/buildings")}`}>Buildings</Link></li>
+              <li><Link to="/projects/hotels" className={`dropdown-item ${isActive("/hotels")}`}>Hotels</Link></li>
+              <li><Link to="/projects/special-projects" className={`dropdown-item ${isActive("/special-projects")}`}>Special Projects</Link></li>
+              <li><Link to="/projects/infrastructure" className={`dropdown-item ${isActive("/infrastructure")}`}>Infrastructure</Link></li>
             </ul>
-          </div>
-        </div>
+          </li>
+          <li className="nav-item">
+            <Link to="/contact" className={`nav-link ${isActive("/contact")}`}>Contact</Link>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
       </nav>
     </>
   );
