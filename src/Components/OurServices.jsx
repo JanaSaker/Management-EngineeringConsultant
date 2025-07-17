@@ -16,35 +16,35 @@ import services6 from '../../src/assets/service/service-6.jpg';
 const services = [
   {
     title: 'Tendering & Procurement',
-    description: 'Innovative and sustainable design solutions tailored to meet modern needs while preserving aesthetic integrity.',
+    description: 'We ensure transparent prequalification phase, bidding process and tender analysis and award in addition to cost-effective sourcing, and timely delivery of materials and services to keep your project on track and within budget.',
     image: services1,
     icon: icoservice1,
     link: '#'
   },
   {
     title: 'Supervision & Contract Administration',
-    description: 'Realistic visualizations that bring designs to life through detailed architectural walkthroughs and animated concepts.',
+    description: 'We oversee every phase of your project with emphasis on quality execution, compliance with specifications, and smooth coordination between all parties from project onset to contract closure.',
     image: services2,
     icon: icoservice2,
     link: '#'
   },
   {
     title: 'Project & Construction Management',
-    description: 'Functional and efficient layout planning customized for comfort, lifestyle, and future growth.',
+    description: 'Planning every step of the construction process—coordinating teams, timelines, and resources with strict cost and time control are the cornerstone for efficient execution, high-quality outcomes, and complete client satisfaction through smart resource allocation.',
     image: services3,
     icon: icoservice3,
     link: '#'
   },
   {
     title: 'Client Representation',
-    description: 'Creative, client-focused interiors that combine style, comfort, and purposeful space usage.',
+    description: 'At every stage of the project our Clients vision, standards, and interests are upheld through clear communication, informed decision-making, and effective project oversight.',
     image: services4,
     icon: icoservice4,
     link: '#'
   },
   {
     title: 'Claims & Delay Analysis',
-    description: 'Transforming existing spaces with strategic upgrades that enhance function, beauty, and value.',
+    description: 'We identify potential issues before they escalate into claims and thoroughly analyze their particulars with a focus on historical shortcomings, contractual obligations, delays, and cost impacts to safeguard the Client’s interests.',
     image: services5,
     icon: icoservice5,
     link: '#'

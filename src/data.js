@@ -68,7 +68,6 @@ const projectData = [
             <li>Scope: Full Design Consultant Enabling works</li>
             <li>Client: Gamma Real Estate Built Up</li>
             <li>Area: 15,000m²</li>
-            <li>Start Date: 2007</li>
             <li>Project Duration: 24 months</li>`,
             images:[{
               src:hosn1,
@@ -91,7 +90,6 @@ const projectData = [
             <li>Client: Rawche Palm</li>
             <li>Consultant: Said Jazairi</li>
             <li>Built Up Area: 18,000m²</li>
-            <li>Start Date: 2010</li>
             <li>Project Duration: 36 months</li>`,
             images:[{
               src:bahri1,
@@ -111,7 +109,6 @@ const projectData = [
             <li>Scope: Full Design</li>
             <li>Client: Societe des Travaux du Congo</li>
             <li>Built Up Area: 22,000m²</li>
-            <li>Start Date: 2011</li>
             <li>Project Duration: 24 months</li>
             <li>Project Cost: $</li>`,
             images:[{
@@ -133,7 +130,6 @@ const projectData = [
             <li>Scope: Project Manager</li>
             <li>Client: StruXures</li>
             <li>Built Up Area: 5,900m²</li>
-            <li>Start Date: 2015</li>
             <li>Project Duration: 24 months</li>`,
             images:[{
               src:van1,
@@ -153,7 +149,6 @@ const projectData = [
             <li>Ashrafieh Beirut – Lebanon</li>
             <li>Scope: Construction Manager</li>
             <li>Client: StruXures</li>
-            <li>Start Date: 2012</li>
             <li>Project Duration: 24 months</li>`,
             images:[{
               src:acacia1,
@@ -187,7 +182,6 @@ const projectData = [
             <li>Client: Cheikh Mohammad Al Shugary</li>
             <li>Consultant: Khatib & Alami</li>
             <li>Area: 4,000m2</li>
-            <li>Start Date: 2009</li>
             <li>Project Duration: 36 months</li>`,
             images:[{
               src:ledix1,
@@ -210,7 +204,6 @@ const projectData = [
             <li>Client: Rawche Palm</li>
             <li>ID: Fouad Naayem / Architect</li>
             <li>Built Up Area: 120,000m²</li>
-            <li>Start Date: 2013</li>
             <li>Project Duration: 36 months</li>`,
             images:[{
               src:leroyal1,
@@ -232,7 +225,6 @@ const projectData = [
             <li>Scope: Consultant/Project Manager</li>
             <li>Client:Leisure Hills </li>
             <li>Built Up Area: 6,000m²</li>
-            <li>Start Date: 2015</li>
             <li>Project Duration: 12 months</li>`,
             images:[{
               src:leroyaldb1,
@@ -256,7 +248,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Scope: Consultant/Owner Representative</li>
             <li>Client: Sharikat Al Ikarat wal Abniah (SIWA)</li>
             <li>Built Up Area:  22,000m²</li>
-            <li>Start Date: 2016</li>
             <li>Project Duration: 24 months</li>`,
             images:[{
               src:hilton1,
@@ -292,7 +283,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Adlieh-Beirut Lebanon</li>
             <li>Scope: Contractor</li>
             <li>Client: Cesar Debbas & Fils</li>
-            <li>Start Date: 2023</li>
             <li>Project Duration: 9 months</li>`,
             images:[{
               src:debbasHQ1,
@@ -314,7 +304,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Client: Cesar Debbas & Fils</li>
             <li>ID: Sandra Ghantous</li>
             <li>Built Up Area: 18,000m²</li>
-            <li>Start Date: 2022</li>
             <li>Project Duration: 12 months</li>`,
             images:[{
               src:light1,
@@ -334,7 +323,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Downtown Beirut – Lebanon</li>
             <li>Scope: Construction Manager</li>
             <li>Client: Brazil Embassy</li>
-            <li>Start Date: 2023</li>
             <li>Project Duration: 6months</li>`,
             images:[{
               src:brazil1,
@@ -355,7 +343,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Mount Lebanon, Lebanon</li>
             <li>Scope: Construction Manager</li>
             <li>Client: Mr Rabih Ali</li>
-            <li>Start Date: 2020</li>
             <li>Project Duration: 12 months</li>`,
             images:[{
              src:ainksour1,
@@ -389,7 +376,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Client: Saaleh Barakat</li>
             <li>ID: L.E.FT</li>
             <li>Built Up Area: 800m²</li>
-            <li>Start Date: 2015</li>
             <li>Project Duration: 10 months</li>`,
             images:[{
               src:saleh1,
@@ -420,7 +406,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Scope: Technical Assistant & Quality Control</li>
             <li>Client: CET</li>
             <li>Consultant: Khatib & Alami</li>
-            <li>Start Date: 2001</li>
             <li>Project Duration: 48 months</li>`,
             images:[{
               src:osp1,
@@ -442,7 +427,6 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Scope: Project Director</li>
             <li>Client: OGERO</li>
             <li>Consultant: Khatib & Alami</li>
-            <li>Start Date: 2018</li>
             <li>Project Duration: 36 months</li>`,
             images:[{
           src:fttx1
@@ -454,7 +438,8 @@ Our involvement extended into the defects liability period, where we conducted i
           description: `
             <p>We were tasked to replace the existing public switched telephone network (PSTN) situated in part of Mount & South Lebanon by the Fiber Optic infrastructure FTTX. This transformation involved migrating the customer base to the new platform by the construction & installation of key fiber optic components including the Fiber to the X (FTTX), the Optical Distribution network (ODN), the Optical Line Network (OLT), the active cabinets and the Customer Premise Equipment (CPE).</p>
             <p>Execution was conducted in a difficult landscape of different actors with overlapping responsibilities in monitoring and approvals. Additionally, coordination with municipalities and utility agencies presented further challenges, requiring meticulous planning and collaboration. Unforeseen disruptions due to the financial collapse and the COVID-19 pandemic put significant strains on operations creating constraints on procurement and logistics.</p>
-            <p>Despite these difficulties and through adaptive execution and mitigating delay planning the project progressed efficiently and deployment of fiber optic was successful in different places.</p>`
+            <p>Despite these difficulties and through adaptive execution and mitigating delay planning the project progressed efficiently and deployment of fiber optic was successful in different places.</p>
+            `
         },
         {
           id: 3,
@@ -464,14 +449,12 @@ Our involvement extended into the defects liability period, where we conducted i
             <li>Scope: Contrator</li>
             <li>Client: Al Hamra Group</li>
             <li>Supplier: AS&E</li>
-            <li>Start Date: 2014</li>
             <li>Project Duration: 6 months</li>`,
             images:[{
               src:zportal,
             },
             {
               src:zportal1,
-              // alt:"al-hosn-2"
             }],
           description: `
             <p>We were entrusted with the execution and handover of the civil and backbone infrastructure works for the installation of a state-of-the-art vehicle scanner at the main entrance of the Lebanese Ministry of Defense.</p>
