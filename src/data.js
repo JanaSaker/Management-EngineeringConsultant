@@ -3,8 +3,8 @@ import hosn1 from "../src/assets/AlHosn/PHOTO 2.jpg"
 import hosn2 from "../src/assets/AlHosn/PHOTO 4.jpg"
 import bahri1 from "../src/assets/BahriGarden/PHOTO 8.jpg"
 import bahri2 from "../src/assets/BahriGarden/PHOTO 9.jpg"
-import belle1 from "../src/assets/BelleVue/PHOTO 4.jpg"
-import belle2 from "../src/assets/BelleVue/building.jpg"
+import belle1 from "../src/assets/BelleVue/belle1.png"
+import belle2 from "../src/assets/BelleVue/belle2.png"
 import van1 from "../src/assets/VanDyke/PHOTO 4.jpg"
 import van2 from "../src/assets/VanDyke/photo 7.jpg"
 import acacia1 from './assets/Acacia/Acacia1.jpg'
@@ -109,8 +109,7 @@ const projectData = [
             <li>Scope: Full Design</li>
             <li>Client: Societe des Travaux du Congo</li>
             <li>Built Up Area: 22,000m²</li>
-            <li>Project Duration: 24 months</li>
-            <li>Project Cost: $</li>`,
+            <li>Project Duration: 24 months</li>`,
             images:[{
               src:belle1,
             },

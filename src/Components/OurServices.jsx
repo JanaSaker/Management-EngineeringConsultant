@@ -1,4 +1,4 @@
-import React from 'react';
+// import React from 'react';
 import icoservice1 from '../../src/assets/icon/icon-5.png';
 import icoservice2 from '../../src/assets/icon/icon-6.png';
 import icoservice3 from '../../src/assets/icon/icon-7.png';
